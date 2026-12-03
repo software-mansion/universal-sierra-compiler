@@ -277,11 +277,11 @@ dependencies = [
 
 [[package]]
 name = "cairo-lang-casm"
-version = "2.22.0"
+version = "2.23.0-rc.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "81a6d3ea3da13f3453a24203885be2ab0528ef3e7feac293b0dd53f07792c586"
+checksum = "3f86f6cadd434436b7dd5cb1ea8a651c35294fea4ae7f7a3807b2ec7627e5dc1"
 dependencies = [
- "cairo-lang-utils 2.22.0",
+ "cairo-lang-utils 2.23.0-rc.1",
  "indoc 2.0.7",
  "num-bigint 0.4.8",
  "num-traits",
@@ -433,11 +433,11 @@ dependencies = [
 
 [[package]]
 name = "cairo-lang-eq-solver"
-version = "2.22.0"
+version = "2.23.0-rc.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "1a697e46d66bb02cf9fc8faf5ecaeca924cd96332514bf2f21a4d8fa4813c607"
+checksum = "20cb9a7907d20572a27b35ccd22116a3ebcf22e16051e9610713c4266b655716"
 dependencies = [
- "cairo-lang-utils 2.22.0",
+ "cairo-lang-utils 2.23.0-rc.1",
  "good_lp",
 ]
 
@@ -732,12 +732,12 @@ dependencies = [
 
 [[package]]
 name = "cairo-lang-sierra"
-version = "2.22.0"
+version = "2.23.0-rc.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "2342aafd50c7c36ae3898640891e309e1cdf7d2a04c2e526659cee77d42e9894"
+checksum = "15ad141ada844430975238ab538318cf6473de653732ccbd64315bfebbb7dadd"
 dependencies = [
  "anyhow",
- "cairo-lang-utils 2.22.0",
+ "cairo-lang-utils 2.23.0-rc.1",
  "const-fnv1a-hash",
  "convert_case 0.12.0",
  "derivative",
@@ -783,14 +783,14 @@ dependencies = [
 
 [[package]]
 name = "cairo-lang-sierra-ap-change"
-version = "2.22.0"
+version = "2.23.0-rc.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "c5e8ba1b3cab3edea7384160271afae587bfa0db54d2497d749765eeebec3a30"
+checksum = "020058c38ce00280dc27dad6c4ecd8884e71c77ed4daadc0046403c01fbd7b41"
 dependencies = [
- "cairo-lang-eq-solver 2.22.0",
- "cairo-lang-sierra 2.22.0",
+ "cairo-lang-eq-solver 2.23.0-rc.1",
+ "cairo-lang-sierra 2.23.0-rc.1",
  "cairo-lang-sierra-type-size",
- "cairo-lang-utils 2.22.0",
+ "cairo-lang-utils 2.23.0-rc.1",
  "itertools 0.15.0",
  "num-bigint 0.4.8",
  "num-traits",
@@ -824,14 +824,14 @@ dependencies = [
 
 [[package]]
 name = "cairo-lang-sierra-gas"
-version = "2.22.0"
+version = "2.23.0-rc.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ccecdb8adf3f54735804245af27e5157360c041a21b4bebf24f06b7092f0abbf"
+checksum = "e883996781b4e6b8010a393074208692efd4ebc546578bd2f197fea6febeb9bd"
 dependencies = [
- "cairo-lang-eq-solver 2.22.0",
- "cairo-lang-sierra 2.22.0",
+ "cairo-lang-eq-solver 2.23.0-rc.1",
+ "cairo-lang-sierra 2.23.0-rc.1",
  "cairo-lang-sierra-type-size",
- "cairo-lang-utils 2.22.0",
+ "cairo-lang-utils 2.23.0-rc.1",
  "itertools 0.15.0",
  "num-bigint 0.4.8",
  "num-traits",
@@ -936,17 +936,17 @@ dependencies = [
 
 [[package]]
 name = "cairo-lang-sierra-to-casm"
-version = "2.22.0"
+version = "2.23.0-rc.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "0885c41fee02d4df5ac227cad06c3f7b14cba41c86bf1c155c5a4b646f39e78d"
+checksum = "c87ae7c12413da15957b0d7a70236cf9975dc6ca34e14cb65ca38597ae40e20b"
 dependencies = [
  "assert_matches",
- "cairo-lang-casm 2.22.0",
- "cairo-lang-sierra 2.22.0",
- "cairo-lang-sierra-ap-change 2.22.0",
- "cairo-lang-sierra-gas 2.22.0",
+ "cairo-lang-casm 2.23.0-rc.1",
+ "cairo-lang-sierra 2.23.0-rc.1",
+ "cairo-lang-sierra-ap-change 2.23.0-rc.1",
+ "cairo-lang-sierra-gas 2.23.0-rc.1",
  "cairo-lang-sierra-type-size",
- "cairo-lang-utils 2.22.0",
+ "cairo-lang-utils 2.23.0-rc.1",
  "indoc 2.0.7",
  "itertools 0.15.0",
  "num-bigint 0.4.8",
@@ -957,12 +957,12 @@ dependencies = [
 
 [[package]]
 name = "cairo-lang-sierra-type-size"
-version = "2.22.0"
+version = "2.23.0-rc.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "f5a421a7be094b49a399fce6bb43b333f62f39cc141ee13406e34008bc19ec59"
+checksum = "9846cceee66af81694ca23af1b49913bb2cd82cc392e514d5e76dc51139e96d0"
 dependencies = [
- "cairo-lang-sierra 2.22.0",
- "cairo-lang-utils 2.22.0",
+ "cairo-lang-sierra 2.23.0-rc.1",
+ "cairo-lang-utils 2.23.0-rc.1",
 ]
 
 [[package]]
@@ -1047,15 +1047,15 @@ dependencies = [
 
 [[package]]
 name = "cairo-lang-starknet-classes"
-version = "2.22.0"
+version = "2.23.0-rc.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "33da80d4e34febfc31451947be469a6c931145c71b4ef2dfdb1a441f492169f5"
+checksum = "09feaa3a944e6f4bc2bc618253abd2ce992d98dc30265f0a1ae0c88fce930df6"
 dependencies = [
- "cairo-lang-casm 2.22.0",
- "cairo-lang-sierra 2.22.0",
- "cairo-lang-sierra-to-casm 2.22.0",
+ "cairo-lang-casm 2.23.0-rc.1",
+ "cairo-lang-sierra 2.23.0-rc.1",
+ "cairo-lang-sierra-to-casm 2.23.0-rc.1",
  "cairo-lang-sierra-type-size",
- "cairo-lang-utils 2.22.0",
+ "cairo-lang-utils 2.23.0-rc.1",
  "convert_case 0.12.0",
  "itertools 0.15.0",
  "num-bigint 0.4.8",
@@ -1156,9 +1156,9 @@ dependencies = [
 
 [[package]]
 name = "cairo-lang-utils"
-version = "2.22.0"
+version = "2.23.0-rc.1"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "a8c64cae4b7a4c7643e2af8a0449655e24de35c8e3efbb5f15aed6c6fb60cbbd"
+checksum = "4c89327a3e80f43d127a2000c0a2bfca10c9a3defdecc41614f9020fe62e1416"
 dependencies = [
  "hashbrown 0.17.1",
  "indexmap 2.11.4",
@@ -3258,9 +3258,9 @@ name = "universal-sierra-compiler"
 version = "2.11.0"
 dependencies = [
  "anyhow",
- "cairo-lang-casm 2.22.0",
- "cairo-lang-sierra 2.22.0",
- "cairo-lang-sierra-to-casm 2.22.0",
+ "cairo-lang-casm 2.23.0-rc.1",
+ "cairo-lang-sierra 2.23.0-rc.1",
+ "cairo-lang-sierra-to-casm 2.23.0-rc.1",
  "cairo-lang-sierra-type-size",
  "cairo-lang-starknet 1.0.0-alpha.6",
  "cairo-lang-starknet-classes",
