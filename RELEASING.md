@@ -6,6 +6,13 @@
 4. Merge introduced changes to master branch.
 5. Manually dispatch release workflow on Github from `master` branch.
 
-> [!NOTE]
-> If the release contains release candidate of Cairo dependencies, USC
-> should also be a release candidate.
+# Notes
+
+**If** the release contains release candidate of Cairo dependencies, USC
+should also be a release candidate.
+
+**If** the release contains patch update (e.g. from `1.10.0` to `1.10.1`) of Cairo dependencies, USC
+should also be a patch update.
+
+**Unless** the release contains patch update (e.g. from `1.10.0` to `1.10.1`) of Cairo dependencies,
+tests for new version should be added.
