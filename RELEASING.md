@@ -5,3 +5,7 @@
 3. Create a pull request with title `Release MAJOR.MINOR.PATCH`.
 4. Merge introduced changes to master branch.
 5. Manually dispatch release workflow on Github from `master` branch.
+
+> [!NOTE]
+> If the release contains release candidate of Cairo dependencies, USC
+> should also be a release candidate.
